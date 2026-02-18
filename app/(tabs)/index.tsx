@@ -1,9 +1,5 @@
-import { Text, View } from "react-native";
+import { Redirect } from "expo-router";
 
-export default function HomeScreen() {
-  return (
-    <View className="flex-1 items-center justify-center bg-pink-600">
-      <Text className="text-white text-xl font-bold">Tailwind OK</Text>
-    </View>
-  );
+export default function Index() {
+    return <Redirect href="/(main)" />;
 }
